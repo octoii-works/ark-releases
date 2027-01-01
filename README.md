@@ -1,3 +1,5 @@
+<img src="assets/brand/ark-icon.png" width="96" height="96" alt="Ark">
+
 # Ark Releases
 
 Official signed release artifacts and static update manifests for **Ark**.
